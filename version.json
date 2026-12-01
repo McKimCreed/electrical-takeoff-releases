@@ -1,12 +1,12 @@
 {
-  "version": "1.7.1",
-  "installer_url": "https://github.com/McKimCreed/electrical-takeoff-releases/releases/download/v1.7.1/McKimCreedTakeoff-Setup-1.7.1.exe",
-  "published": "2026-11-17",
-  "notes": "Large drawing sets no longer slow down or run out of memory",
+  "version": "1.7.2",
+  "installer_url": "https://github.com/McKimCreed/electrical-takeoff-releases/releases/download/v1.7.2/McKimCreedTakeoff-Setup-1.7.2.exe",
+  "published": "2026-12-01",
+  "notes": "Markups are easier to find and select.",
   "highlights": {
-    "features": [],
-    "fixes": [
-      "Fixed the app becoming slow and using 10+ GB of memory on very large drawing sets,Smoother scrolling while sheets are loading"
-    ]
+    "features": [
+      "Markups tab: click a row to jump to that markup, hover a row to outline it on the sheet; Ctrl+click selects a markup from any mode"
+    ],
+    "fixes": []
   }
 }
