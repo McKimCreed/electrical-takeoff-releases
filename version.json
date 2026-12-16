@@ -1,11 +1,13 @@
 {
-  "version": "1.7.2",
-  "installer_url": "https://github.com/McKimCreed/electrical-takeoff-releases/releases/download/v1.7.2/McKimCreedTakeoff-Setup-1.7.2.exe",
-  "published": "2026-12-01",
-  "notes": "Markups are easier to find and select.",
+  "version": "1.8.0",
+  "installer_url": "https://github.com/McKimCreed/electrical-takeoff-releases/releases/download/v1.8.0/McKimCreedTakeoff-Setup-1.8.0.exe",
+  "published": "2026-12-16",
+  "notes": "Layer groups and editable takeoff marks in PDF export",
   "highlights": {
     "features": [
-      "Markups tab: click a row to jump to that markup, hover a row to outline it on the sheet; Ctrl+click selects a markup from any mode"
+      "Layer groups: create groups, assign layers, and export Excel/CSV sorted by group",
+      "Sort layers by group",
+      "Editable PDF export now makes takeoff marks selectable annotations in Bluebeam (grouped by layer name)"
     ],
     "fixes": []
   }
